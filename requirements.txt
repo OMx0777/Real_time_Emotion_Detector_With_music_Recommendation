@@ -1,0 +1,8 @@
+opencv-contrib-python
+ipykernel
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+torchmetrics
